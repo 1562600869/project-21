@@ -1,0 +1,25 @@
+{
+  "name": "android-crash-analyzer",
+  "version": "1.0.0",
+  "description": "Android崩溃日志分析工具 - 提取崩溃堆栈，按异常类型分组统计，输出Top 5崩溃报告",
+  "main": "src/crash-analyzer.js",
+  "bin": {
+    "crash-analyzer": "src/crash-analyzer.js"
+  },
+  "scripts": {
+    "analyze": "node src/crash-analyzer.js",
+    "test": "node src/crash-analyzer.js sample_android.log crash_report.txt"
+  },
+  "keywords": [
+    "android",
+    "crash",
+    "log",
+    "analyzer",
+    "debugging"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}

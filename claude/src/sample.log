@@ -1,0 +1,88 @@
+06-08 10:15:23.456 1234 1234 D ActivityManager: Start activity com.example.app/.MainActivity
+06-08 10:15:24.789 1234 1234 I System.out: Application started
+06-08 10:15:30.123 1234 1234 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 10:15:30.123 1234 1234 E AndroidRuntime: Process: com.example.app, PID: 1234
+06-08 10:15:30.123 1234 1234 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.TextView.setText(java.lang.CharSequence)' on a null object reference
+06-08 10:15:30.123 1234 1234 E AndroidRuntime: 	at com.example.app.MainActivity.onCreate(MainActivity.java:42)
+06-08 10:15:30.123 1234 1234 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8000)
+06-08 10:15:30.123 1234 1234 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1309)
+06-08 10:15:30.123 1234 1234 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3422)
+06-08 10:15:30.123 1234 1234 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601)
+06-08 10:15:31.000 1234 1234 I ActivityManager: Process com.example.app has died
+06-08 10:20:15.456 2345 2345 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 10:20:15.456 2345 2345 E AndroidRuntime: Process: com.example.chat, PID: 2345
+06-08 10:20:15.456 2345 2345 E AndroidRuntime: java.lang.IllegalStateException: Fragment ChatFragment{abc1234} not attached to a context.
+06-08 10:20:15.456 2345 2345 E AndroidRuntime: 	at androidx.fragment.app.Fragment.requireContext(Fragment.java:900)
+06-08 10:20:15.456 2345 2345 E AndroidRuntime: 	at com.example.chat.ChatFragment.loadMessages(ChatFragment.java:156)
+06-08 10:20:15.456 2345 2345 E AndroidRuntime: 	at com.example.chat.ChatFragment$1.onResponse(ChatFragment.java:89)
+06-08 10:20:15.456 2345 2345 E AndroidRuntime: 	at retrofit2.DefaultCallAdapterFactory$ExecutorCallbackCall$1.lambda$onResponse$0(DefaultCallAdapterFactory.java:89)
+06-08 10:25:00.789 3456 3456 D NetworkMonitor: Connection available
+06-08 10:30:45.123 3456 3478 E AndroidRuntime: FATAL EXCEPTION: AsyncTask #1
+06-08 10:30:45.123 3456 3478 E AndroidRuntime: Process: com.example.gallery, PID: 3456
+06-08 10:30:45.123 3456 3478 E AndroidRuntime: java.lang.OutOfMemoryError: Failed to allocate a 52428816 byte allocation with 16777216 free bytes and 46MB until OOM
+06-08 10:30:45.123 3456 3478 E AndroidRuntime: 	at dalvik.system.VMRuntime.newNonMovableArray(Native Method)
+06-08 10:30:45.123 3456 3478 E AndroidRuntime: 	at android.graphics.BitmapFactory.nativeDecodeAsset(Native Method)
+06-08 10:30:45.123 3456 3478 E AndroidRuntime: 	at android.graphics.BitmapFactory.decodeStream(BitmapFactory.java:696)
+06-08 10:30:45.123 3456 3478 E AndroidRuntime: 	at com.example.gallery.ImageLoader.loadBitmap(ImageLoader.java:78)
+06-08 10:35:12.456 4567 4567 I System.out: User logged in
+06-08 10:40:33.789 4567 4567 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 10:40:33.789 4567 4567 E AndroidRuntime: Process: com.example.app, PID: 4567
+06-08 10:40:33.789 4567 4567 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int com.example.app.model.User.id' on a null object reference
+06-08 10:40:33.789 4567 4567 E AndroidRuntime: 	at com.example.app.ProfileActivity.loadProfile(ProfileActivity.java:67)
+06-08 10:40:33.789 4567 4567 E AndroidRuntime: 	at com.example.app.ProfileActivity.onResume(ProfileActivity.java:45)
+06-08 10:40:33.789 4567 4567 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnResume(Instrumentation.java:1456)
+06-08 10:40:33.789 4567 4567 E AndroidRuntime: 	at android.app.Activity.performResume(Activity.java:8200)
+06-08 10:45:00.123 5678 5678 W System.err: Warning: resource leak detected
+06-08 10:50:22.456 5678 5690 E AndroidRuntime: FATAL EXCEPTION: OkHttp Dispatcher
+06-08 10:50:22.456 5678 5690 E AndroidRuntime: Process: com.example.network, PID: 5678
+06-08 10:50:22.456 5678 5690 E AndroidRuntime: java.lang.SecurityException: Permission denied (missing INTERNET permission?)
+06-08 10:50:22.456 5678 5690 E AndroidRuntime: 	at java.net.SocketException.<init>(SocketException.java:location)
+06-08 10:50:22.456 5678 5690 E AndroidRuntime: 	at libcore.io.IoBridge.maybeThrowAfterSendto(IoBridge.java:location)
+06-08 10:50:22.456 5678 5690 E AndroidRuntime: 	at com.example.network.ApiClient.execute(ApiClient.java:123)
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: Process: com.example.player, PID: 6789
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: java.lang.IllegalStateException: Could not execute method for android:onClick
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: 	at android.view.View$DeclaredOnClickListener.onClick(View.java:6082)
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: 	at android.view.View.performClick(View.java:7350)
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: Caused by: java.lang.reflect.InvocationTargetException
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'void com.example.player.MediaService.play()' on a null object reference
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: 	at com.example.player.PlayerActivity.onPlayClicked(PlayerActivity.java:89)
+06-08 10:55:11.789 6789 6789 E AndroidRuntime: 	at com.example.player.PlayerActivity.onClick(PlayerActivity.java:56)
+06-08 11:00:00.123 7890 7890 D GCMonitor: GC completed
+06-08 11:05:45.456 7890 7890 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 11:05:45.456 7890 7890 E AndroidRuntime: Process: com.example.settings, PID: 7890
+06-08 11:05:45.456 7890 7890 E AndroidRuntime: java.lang.ClassCastException: java.lang.String cannot be cast to java.lang.Integer
+06-08 11:05:45.456 7890 7890 E AndroidRuntime: 	at com.example.settings.SettingsActivity.readPreference(SettingsActivity.java:102)
+06-08 11:05:45.456 7890 7890 E AndroidRuntime: 	at com.example.settings.SettingsActivity.onCreate(SettingsActivity.java:55)
+06-08 11:05:45.456 7890 7890 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8000)
+06-08 11:10:33.789 8901 8901 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 11:10:33.789 8901 8901 E AndroidRuntime: Process: com.example.list, PID: 8901
+06-08 11:10:33.789 8901 8901 E AndroidRuntime: java.lang.IndexOutOfBoundsException: Index: 5, Size: 3
+06-08 11:10:33.789 8901 8901 E AndroidRuntime: 	at java.util.ArrayList.get(ArrayList.java:437)
+06-08 11:10:33.789 8901 8901 E AndroidRuntime: 	at com.example.list.ListAdapter.getItem(ListAdapter.java:34)
+06-08 11:10:33.789 8901 8901 E AndroidRuntime: 	at com.example.list.ListAdapter.getView(ListAdapter.java:45)
+06-08 11:10:33.789 8901 8901 E AndroidRuntime: 	at android.widget.AbsListView.obtainView(AbsListView.java:2372)
+06-08 11:15:00.123 9012 9012 I ActivityManager: Starting activity
+06-08 11:20:22.456 9012 9012 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 11:20:22.456 9012 9012 E AndroidRuntime: Process: com.example.app, PID: 9012
+06-08 11:20:22.456 9012 9012 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String com.example.app.model.Config.getApiUrl()' on a null object reference
+06-08 11:20:22.456 9012 9012 E AndroidRuntime: 	at com.example.app.SplashActivity.initNetwork(SplashActivity.java:33)
+06-08 11:20:22.456 9012 9012 E AndroidRuntime: 	at com.example.app.SplashActivity.onCreate(SplashActivity.java:21)
+06-08 11:20:22.456 9012 9012 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8000)
+06-08 11:25:15.789 1023 1023 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 11:25:15.789 1023 1023 E AndroidRuntime: Process: com.example.gallery, PID: 1023
+06-08 11:25:15.789 1023 1023 E AndroidRuntime: java.lang.OutOfMemoryError: Failed to allocate a 104857632 byte allocation with 8388608 free bytes and 24MB until OOM
+06-08 11:25:15.789 1023 1023 E AndroidRuntime: 	at dalvik.system.VMRuntime.newNonMovableArray(Native Method)
+06-08 11:25:15.789 1023 1023 E AndroidRuntime: 	at android.graphics.BitmapFactory.nativeDecodeStream(Native Method)
+06-08 11:25:15.789 1023 1023 E AndroidRuntime: 	at android.graphics.BitmapFactory.decodeStream(BitmapFactory.java:696)
+06-08 11:25:15.789 1023 1023 E AndroidRuntime: 	at com.example.gallery.FullScreenViewer.displayImage(FullScreenViewer.java:45)
+06-08 11:30:00.123 1100 1100 D Choreographer: Skipped 42 frames! The application may be doing too much work on its main thread.
+06-08 11:35:45.456 1100 1100 E AndroidRuntime: FATAL EXCEPTION: main
+06-08 11:35:45.456 1100 1100 E AndroidRuntime: Process: com.example.app, PID: 1100
+06-08 11:35:45.456 1100 1100 E AndroidRuntime: java.lang.IllegalStateException: Can not perform this action after onSaveInstanceState
+06-08 11:35:45.456 1100 1100 E AndroidRuntime: 	at androidx.fragment.app.FragmentManager.checkStateLoss(FragmentManager.java:1844)
+06-08 11:35:45.456 1100 1100 E AndroidRuntime: 	at androidx.fragment.app.FragmentManager.enqueueAction(FragmentManager.java:1884)
+06-08 11:35:45.456 1100 1100 E AndroidRuntime: 	at androidx.fragment.app.BackStackRecord.commitInternal(BackStackRecord.java:329)
+06-08 11:35:45.456 1100 1100 E AndroidRuntime: 	at androidx.fragment.app.BackStackRecord.commit(BackStackRecord.java:294)
+06-08 11:35:45.456 1100 1100 E AndroidRuntime: 	at com.example.app.HomeActivity.showFragment(HomeActivity.java:112)

@@ -1,0 +1,191 @@
+Android 崩溃详细分析报告
+================================================================================
+生成时间: 2026-06-08T03:13:58.822Z
+日志文件: sample_android.log
+总崩溃数: 15
+================================================================================
+
+
+################################################################################
+# 1. java.lang.NullPointerException
+################################################################################
+出现次数: 6
+
+--- 崩溃 #1 ---
+时间: 2024-01-15 10:23:45.123
+主要异常: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.TextView.setText(java.lang.CharSequence)' on a null object reference
+
+完整堆栈:
+  at com.example.app.MainActivity.updateUI(MainActivity.java:45)
+  at com.example.app.MainActivity.onCreate(MainActivity.java:23)
+  at android.app.Activity.performCreate(Activity.java:8000)
+  at android.app.Activity.performCreate(Activity.java:7984)
+  at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1309)
+
+--- 崩溃 #2 ---
+时间: 2024-01-15 10:24:12.456
+主要异常: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.Button.setOnClickListener(android.view.View$OnClickListener)' on a null object reference
+
+完整堆栈:
+  at com.example.app.LoginActivity.setupListeners(LoginActivity.java:67)
+  at com.example.app.LoginActivity.onCreate(LoginActivity.java:34)
+  at android.app.Activity.performCreate(Activity.java:8000)
+
+--- 崩溃 #3 ---
+时间: 2024-01-15 10:26:44.012
+主要异常: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.app/com.example.app.ProfileActivity}: java.lang.NullPointerException
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String android.os.Bundle.getString(java.lang.String)' on a null object reference
+
+完整堆栈:
+  at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3449)
+  at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601)
+  at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:85)
+  at com.example.app.ProfileActivity.onCreate(ProfileActivity.java:28)
+  at android.app.Activity.performCreate(Activity.java:8000)
+
+--- 崩溃 #4 ---
+时间: 2024-01-15 10:28:22.678
+主要异常: java.lang.NullPointerException: Attempt to invoke virtual method 'int java.lang.Integer.intValue()' on a null object reference
+
+完整堆栈:
+  at com.example.app.CalculatorActivity.calculate(CalculatorActivity.java:78)
+  at com.example.app.CalculatorActivity.onButtonClick(CalculatorActivity.java:45)
+  at java.lang.reflect.Method.invoke(Native Method)
+
+--- 崩溃 #5 ---
+时间: 2024-01-15 10:32:29.890
+主要异常: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.ImageView.setImageBitmap(android.graphics.Bitmap)' on a null object reference
+
+完整堆栈:
+  at com.example.app.PhotoActivity.showPhoto(PhotoActivity.java:52)
+  at com.example.app.PhotoActivity.loadAndDisplay(PhotoActivity.java:38)
+  at com.example.app.PhotoActivity.access$100(PhotoActivity.java:12)
+
+--- 崩溃 #6 ---
+时间: 2024-01-15 10:34:52.456
+主要异常: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.support.v7.widget.RecyclerView.setLayoutManager(android.support.v7.widget.RecyclerView$LayoutManager)' on a null object reference
+
+完整堆栈:
+  at com.example.app.ListActivity.setupRecyclerView(ListActivity.java:41)
+  at com.example.app.ListActivity.onCreate(ListActivity.java:25)
+  at android.app.Activity.performCreate(Activity.java:8000)
+
+
+################################################################################
+# 2. java.lang.IllegalStateException
+################################################################################
+出现次数: 4
+
+--- 崩溃 #1 ---
+时间: 2024-01-15 10:25:33.789
+主要异常: java.lang.IllegalStateException: Fragment Manager is already executing transactions
+
+完整堆栈:
+  at androidx.fragment.app.FragmentManager.ensureExecReady(FragmentManager.java:1790)
+  at androidx.fragment.app.FragmentManager.execSingleAction(FragmentManager.java:1826)
+  at com.example.app.HomeActivity.replaceFragment(HomeActivity.java:89)
+  at com.example.app.HomeActivity.onOptionsItemSelected(HomeActivity.java:56)
+
+--- 崩溃 #2 ---
+时间: 2024-01-15 10:29:11.901
+主要异常: java.lang.IllegalStateException: Can not perform this action after onSaveInstanceState
+
+完整堆栈:
+  at androidx.fragment.app.FragmentManager.checkStateLoss(FragmentManager.java:2081)
+  at androidx.fragment.app.FragmentManager.enqueueAction(FragmentManager.java:2122)
+  at androidx.fragment.app.BackStackRecord.commit(BackStackRecord.java:341)
+  at com.example.app.DetailsActivity.showFragment(DetailsActivity.java:112)
+
+--- 崩溃 #3 ---
+时间: 2024-01-15 10:30:05.234
+主要异常: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.app/com.example.app.SettingsActivity}: java.lang.IllegalStateException
+Caused by: java.lang.IllegalStateException: Fragment already added: SettingsFragment{abc123}
+
+完整堆栈:
+  at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3449)
+  at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3601)
+  at androidx.fragment.app.FragmentManager.addFragment(FragmentManager.java:1925)
+  at com.example.app.SettingsActivity.onCreate(SettingsActivity.java:35)
+
+--- 崩溃 #4 ---
+时间: 2024-01-15 10:36:44.012
+主要异常: java.lang.IllegalStateException: Fragment Manager is already executing transactions
+
+完整堆栈:
+  at androidx.fragment.app.FragmentManager.ensureExecReady(FragmentManager.java:1790)
+  at androidx.fragment.app.FragmentManager.execSingleAction(FragmentManager.java:1826)
+  at com.example.app.MainActivity.switchFragment(MainActivity.java:123)
+  at com.example.app.MainActivity.onNavigationItemSelected(MainActivity.java:98)
+
+
+################################################################################
+# 3. java.lang.IndexOutOfBoundsException
+################################################################################
+出现次数: 2
+
+--- 崩溃 #1 ---
+时间: 2024-01-15 10:27:55.345
+主要异常: java.lang.IndexOutOfBoundsException: Index: 5, Size: 3
+
+完整堆栈:
+  at java.util.ArrayList.get(ArrayList.java:437)
+  at com.example.app.adapter.ItemAdapter.onBindViewHolder(ItemAdapter.java:42)
+  at com.example.app.adapter.ItemAdapter.onBindViewHolder(ItemAdapter.java:18)
+  at androidx.recyclerview.widget.RecyclerView$Adapter.onBindViewHolder(RecyclerView.java:7065)
+
+--- 崩溃 #2 ---
+时间: 2024-01-15 10:33:41.123
+主要异常: java.lang.IndexOutOfBoundsException: Index: 10, Size: 5
+
+完整堆栈:
+  at java.util.ArrayList.get(ArrayList.java:437)
+  at com.example.app.adapter.UserAdapter.getItem(UserAdapter.java:35)
+  at com.example.app.UserListActivity.onItemClick(UserListActivity.java:78)
+
+
+################################################################################
+# 4. java.lang.OutOfMemoryError
+################################################################################
+出现次数: 1
+
+--- 崩溃 #1 ---
+时间: 2024-01-15 10:31:18.567
+主要异常: java.lang.OutOfMemoryError: Failed to allocate a 2097152 byte allocation with 1048576 free bytes and 1004KB until OOM
+
+完整堆栈:
+  at java.util.Arrays.copyOf(Arrays.java:3256)
+  at java.util.ArrayList.grow(ArrayList.java:265)
+  at com.example.app.ImageLoader.loadLargeImage(ImageLoader.java:156)
+  at com.example.app.GalleryActivity.displayImage(GalleryActivity.java:89)
+
+
+################################################################################
+# 5. android.database.sqlite.SQLiteException
+################################################################################
+出现次数: 1
+
+--- 崩溃 #1 ---
+时间: 2024-01-15 10:35:33.789
+主要异常: android.database.sqlite.SQLiteException: no such table: users (code 1): , while compiling: SELECT * FROM users
+
+完整堆栈:
+  at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+  at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:901)
+  at com.example.app.db.DatabaseHelper.getAllUsers(DatabaseHelper.java:87)
+  at com.example.app.UserProfileActivity.loadUserData(UserProfileActivity.java:63)
+
+
+################################################################################
+# 6. java.lang.SecurityException
+################################################################################
+出现次数: 1
+
+--- 崩溃 #1 ---
+时间: 2024-01-15 10:37:55.345
+主要异常: java.lang.SecurityException: Permission Denial: opening provider com.android.providers.media.MediaDocumentsProvider from ProcessRecord{abc123 7890:com.example.app/u0a123} (pid=7890, uid=10123) requires android.permission.READ_EXTERNAL_STORAGE
+
+完整堆栈:
+  at android.os.Parcel.readException(Parcel.java:2004)
+  at com.example.app.FilePickerActivity.openFile(FilePickerActivity.java:145)
+  at com.example.app.FilePickerActivity.onActivityResult(FilePickerActivity.java:89)
+
